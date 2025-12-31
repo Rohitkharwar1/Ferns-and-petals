@@ -4,6 +4,8 @@
 This project focuses on building an interactive Sales Analysis Dashboard for Ferns N Petals (FNP) using Microsoft Excel.
 The dashboard provides actionable insights into sales performance, customer behavior, and operational efficiency to support data-driven business decisions.
 
+ ![Image Alt](https://github.com/Rohitkharwar1/Ferns-and-petals/blob/e098ed10884803baf22bee891af063124a2ce8a1/Screenshot%202024-10-24%20160552.png)
+
 ##🛠 Tools & Techniques Used
 
 Microsoft Excel
